@@ -1,0 +1,3 @@
+# Module 1 — One day, one working project
+
+A one-day hackathon in teams of four, with nothing to install. Your team picks a problem from campus or everyday life and builds a first version in AxCode, in Python, SQL or as a web page, using sample data we give you. After lunch every team gets a change request, as happens in real projects, and has 45 minutes to handle it. The team submits to AxReview, the AI code reviewer, and shows the project in a three-minute demo where every member speaks. The day runs from 9:30 to 3:30, with tea at 11:00, lunch at 12:45 and tea at 2:30. You leave with a working project, a written review and a project story for your interviews. It helps if at least one member of each team can already write a small program.
